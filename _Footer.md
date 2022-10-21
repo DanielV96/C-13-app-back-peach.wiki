@@ -1,0 +1,1 @@
+Este proyecto será realizado, diseñado y administrado por el Team `Peach` en el que se validarán los conocimientos adquiridos tanto de JavaScript, Node Js y Mongo DB.
