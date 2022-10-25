@@ -9,7 +9,7 @@ Objetivo:
 Desarrollar el proyecto integrador creando la lógica de negocio de manera eficaz.
 
 
-En el desarrollo del proyecto se evidenciarán las siguientes entidades.
+En el desarrollo del proyecto se evidenciarán las siguientes [Entidades proyecto](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades).
 
-[Entidades proyecto](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades)
+
 
