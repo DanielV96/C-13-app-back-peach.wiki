@@ -13,7 +13,7 @@ Desarrollar el proyecto integrador creando la lógica de negocio de manera efica
 Estas son las [Entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) que se deben tener en cuenta a la hora de desarrollar el proyecto.
 
 
-En el desarrollo del proyecto se evidenciarán las siguientes:
+
 
 
 
