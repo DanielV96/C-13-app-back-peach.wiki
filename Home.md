@@ -8,7 +8,6 @@ Objetivo:
 
 Desarrollar el proyecto integrador creando la lógica de negocio de manera eficaz.
 
-Desa
 
 En el desarrollo del proyecto se evidenciarán las siguientes entidades.
 
