@@ -1,0 +1,1 @@
+aquí se pondrá el diagrama de la idea de negocio.
