@@ -6,7 +6,7 @@ Estas son las entidades que se deben tener en cuenta a la hora de desarrollar el
 
 Objetivo:
 
-Desarrollar el proyecto integrador creando la lógica de negocio de manera eficaz.
+Desarrollar el proyecto integrador creando la lógica de negocio de manera eficaz y funcional.
 
 
 En el desarrollo del proyecto se evidenciarán las siguientes [Entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades).
